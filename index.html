@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>İyi ki Doğdun Anne ❤️</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      font-family:'Poppins',sans-serif;
+      background:linear-gradient(to bottom,#fff0f3,#ffe5ec);
+      overflow-x:hidden;
+      color:#333;
+    }
+
+    .hero{
+      height:100vh;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      padding:20px;
+      position:relative;
+    }
+
+    .hero h1{
+      font-size:4rem;
+      color:#d6336c;
+      margin-bottom:20px;
+      animation:fadeUp 1.5s ease;
+    }
+
+    .hero p{
+      max-width:700px;
+      font-size:1.3rem;
+      line-height:1.8;
+      animation:fadeUp 2s ease;
+    }
+
+    .timeline{
+      width:90%;
+      max-width:900px;
+      margin:auto;
+      padding-bottom:60px;
+    }
+
+    .card{
+      background:white;
+      border-radius:25px;
+      padding:25px;
+      margin:40px 0;
+      box-shadow:0 10px 30px rgba(0,0,0,0.1);
+      transition:0.3s;
+      text-align:center;
+    }
+
+    .card:hover{
+      transform:translateY(-5px);
+    }
+
+    .card img{
+      width:100%;
+      border-radius:20px;
+      margin-bottom:20px;
+      max-height:600px;
+      object-fit:cover;
+    }
+
+    .card h2{
+      color:#d6336c;
+      margin-bottom:15px;
+      font-size:2rem;
+    }
+
+    .card p{
+      font-size:1.1rem;
+      line-height:1.8;
+    }
+
+    .footer{
+      text-align:center;
+      padding:60px 20px;
+      font-size:1.5rem;
+      color:#d6336c;
+      font-weight:600;
+    }
+
+    .heart{
+      position:fixed;
+      bottom:-50px;
+      font-size:25px;
+      animation:float 8s linear infinite;
+      opacity:0.7;
+    }
+
+    @keyframes float{
+      0%{
+        transform:translateY(0) rotate(0deg);
+      }
+
+      100%{
+        transform:translateY(-120vh) rotate(360deg);
+      }
+    }
+
+    @keyframes fadeUp{
+      from{
+        opacity:0;
+        transform:translateY(40px);
+      }
+
+      to{
+        opacity:1;
+        transform:translateY(0);
+      }
+    }
+
+    @media(max-width:768px){
+
+      .hero h1{
+        font-size:2.5rem;
+      }
+
+      .hero p{
+        font-size:1rem;
+      }
+
+      .card h2{
+        font-size:1.5rem;
+      }
+
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- Kalpler -->
+  <div class="heart" style="left:10%; animation-delay:0s;">❤️</div>
+  <div class="heart" style="left:25%; animation-delay:2s;">❤️</div>
+  <div class="heart" style="left:40%; animation-delay:4s;">❤️</div>
+  <div class="heart" style="left:60%; animation-delay:1s;">❤️</div>
+  <div class="heart" style="left:75%; animation-delay:3s;">❤️</div>
+  <div class="heart" style="left:90%; animation-delay:5s;">❤️</div>
+
+  <!-- Giriş -->
+  <section class="hero">
+    <h1>İyi ki Doğdun Anne ❤️</h1>
+
+    <p>
+      Hayatım boyunca bana verdiğin sevgi, destek ve emek için teşekkür ederim.  
+      İyi ki varsın, iyi ki benim annemsin ❤️
+    </p>
+  </section>
+
+  <!-- Kartlar -->
+  <section class="timeline">
+
+    <div class="card">
+      <img src="foto1.jpeg">
+      <h2>Çocukluğum</h2>
+
+      <p>
+        Küçüklüğümden beri her zaman yanımdaydın.  
+        Düştüğümde kaldıran, korktuğumda sarılan ilk kişi sendin ❤️
+      </p>
+    </div>
+
+    <div class="card">
+      <img src="foto2.jpeg">
+      <h2>En Güzel Kahkahalar</h2>
+
+      <p>
+        Seninle güldüğüm anlar hayatımın en güzel anıları arasında ❤️
+      </p>
+    </div>
+
+    <div class="card">
+      <img src="foto3.jpeg">
+      <h2>Birlikte Geçen Güzel Günler</h2>
+
+      <p>
+        Seninle geçirilen en sıradan gün bile benim için çok değerli ❤️
+      </p>
+    </div>
+
+    <div class="card">
+      <img src="foto4.jpeg">
+      <h2>Bugün</h2>
+
+      <p>
+        Bugün senin günün.  
+        Umarım hayatın boyunca hep mutlu olursun.  
+        İyi ki benim annemsin ❤️
+      </p>
+    </div>
+
+  </section>
+
+  <div class="footer">
+    Seni çok seviyorum anne ❤️
+  </div>
+
+</body>
+</html>
